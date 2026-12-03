@@ -159,7 +159,7 @@ QQuickView *createView()
 
   The data directory is usually found at \c /usr/share/$$TARGET (where \c
   $$TARGET is the application name), so for an app called \c harbour-myapp and
-  an input filename of \c "qml\myApp.qml" the resulting file would be found at
+  an input filename of \c "qml/myApp.qml" the resulting file would be found at
   \c /usr/share/harbour-myapp/qml/myApp.qml
 
   The \a filename parameter represents the path relative to the application's data directory.
