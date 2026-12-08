@@ -80,7 +80,7 @@ QString dataDir()
     QFileInfo exe = QFileInfo(applicationPath());
 
     // "/usr/bin/<appname>" --> "/usr/share/<appname>/"
-    QString path = exe.absolutePath();
+    QString path = exe.canonicalPath();
     int i = path.lastIndexOf(QChar('/')) + 1;
     return path.replace(i, path.length() - i, "share/") + appName();
 }
